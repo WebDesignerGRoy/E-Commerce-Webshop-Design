@@ -1,0 +1,441 @@
+/* ===================================
+   TONERWEB – KONTORPRODUKTER
+   style.css
+   =================================== */
+
+/* ---------- Reset & Base ---------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 12px;
+  color: #333;
+  background: #f0f0f0;
+  line-height: 1.5;
+}
+
+a { text-decoration: none; color: inherit; }
+a:hover { text-decoration: underline; }
+ul { list-style: none; }
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 8px;
+}
+
+/* ---------- TOP BAR ---------- */
+.topbar {
+  background: #1a1a1a;
+  color: #ccc;
+  font-size: 12px;
+  padding: 4px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.topbar-left { 
+  color: #fff; 
+  margin-left: 230px;
+}
+.topbar-center { 
+  text-align: center; flex: 1; 
+}
+.topbar-right { 
+  color: #ccc; 
+  margin-right: 235px;
+}
+
+/* ---------- HEADER ---------- */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 8px 12px;
+}
+.header-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  color: inherit;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.logo-top {
+  font-size: 11px;
+  color: #555;
+  letter-spacing: 0.5px;
+  margin-bottom: 1px;
+}
+.logo-brand {
+  font-size: 25px;
+  font-weight: 900;
+  color: #d32f2f;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+.logo-web { color: #1565c0; }
+
+/* Search */
+.search-bar {
+  flex: 1;
+  display: flex;
+  max-width: 360px;
+  border: 1px solid #aaa;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 6px 8px;
+  font-size: 13px;
+  font-family: inherit;
+}
+.search-btn {
+  background: #e0e0e0;
+  border: none;
+  border-left: 1px solid #aaa;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.search-btn:hover { background: #d0d0d0; }
+
+/* Price toggle */
+.price-toggle {
+  display: flex;
+  gap: 10px;
+  font-size: 12px;
+}
+.price-toggle label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Account & Cart */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  font-size: 13px;
+}
+.account-link {
+  color: #333;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.cart-link {
+  position: relative;
+  font-size: 19px;
+}
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  background: #d32f2f;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- MAIN NAV ---------- */
+.main-nav {
+  background: #2e7d32;
+  padding: 0 0;
+}
+.nav-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+.nav-inner2 {
+  background: #1b5e20;
+}
+.nav-link {
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 7px 10px;
+  display: inline-block;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+.nav-link:hover, .nav-link.active {
+  background: rgba(0,0,0,0.25);
+  text-decoration: none;
+}
+.nav-all {
+  margin-left: auto;
+}
+
+/* ---------- BREADCRUMB ---------- */
+.breadcrumb-bar {
+  background: #e8e8e8;
+  border-bottom: 1px solid #ccc;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+.breadcrumb-bar .container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.bc-sep { color: #888; }
+.bc-current {
+  color: #555;
+  font-weight: 600;
+  background: #ddd;
+  border: 1px solid #bbb;
+  border-radius: 2px;
+  padding: 1px 6px;
+}
+
+/* ---------- PAGE LAYOUT ---------- */
+.page-layout {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding-top: 12px;
+  padding-bottom: 24px;
+}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar {
+  flex-shrink: 0;
+  width: 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-box {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  padding: 10px;
+}
+
+/* Kjøpshjelp */
+.kjopshjelp h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1565c0;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+.kjopshjelp .hours {
+  font-size: 11.5px;
+  color: #555;
+  margin-bottom: 6px;
+}
+.kjopshjelp .phone {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 4px;
+}
+.kjopshjelp .email a {
+  font-size: 12px;
+  color: #1565c0;
+}
+.kjopshjelp .email a:hover { text-decoration: underline; }
+
+/* Tilbud box */
+.tilbud-box {
+  background: #fff;
+  border: 2px solid #e53935;
+  padding: 0;
+  overflow: hidden;
+}
+.tilbud-header {
+  background: #e53935;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  padding: 5px;
+  letter-spacing: 0.5px;
+}
+.tilbud-body {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  align-items: center;
+}
+.tilbud-img {
+  font-size: 29px;
+  flex-shrink: 0;
+}
+.tilbud-name {
+  font-size: 12px;
+  color: #333;
+  font-weight: 600;
+}
+.tilbud-price {
+  font-size: 12px;
+  color: #e53935;
+  font-weight: 700;
+  margin-top: 3px;
+}
+
+/* Gratis Frakt */
+.gratisfrakt {
+  background: #fff8e1;
+  border: 1px solid #f9a825;
+  text-align: center;
+}
+.gratis-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #e65100;
+  margin-bottom: 4px;
+}
+.gratis-sub {
+  font-size: 11.5px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.main-content {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  padding: 12px 14px;
+}
+
+.page-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1565c0;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e0e0e0;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- CATEGORY GRID ---------- */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-top: 1px solid #ddd;
+  border-left: 1px solid #ddd;
+}
+
+/* Each category section */
+.cat-section {
+  border-right: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 0;
+}
+
+/* Category header */
+.cat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #e8f0fe;
+  border-bottom: 1px solid #c5cae9;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.cat-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a237e;
+}
+.cat-icon {
+  font-size: 17px;
+  opacity: 0.7;
+}
+
+/* Category list */
+.cat-list {
+  padding: 6px 10px 10px;
+}
+.cat-list li {
+  padding: 1.5px 0;
+}
+.cat-list li a {
+  font-size: 12.5px;
+  color: #1565c0;
+  line-height: 1.5;
+}
+.cat-list li a:hover {
+  text-decoration: underline;
+  color: #d32f2f;
+}
+
+/* ---------- BOTTOM TEXT ---------- */
+.bottom-text {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 2px solid #e0e0e0;
+}
+.bottom-text h2 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 8px;
+  letter-spacing: 0.3px;
+}
+.bottom-text p {
+  font-size: 12.5px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 760px) {
+  .page-layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .sidebar-box { flex: 1; min-width: 140px; }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .nav-inner { flex-wrap: wrap; }
+}
+
+@media (max-width: 480px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+  .header-inner {
+    gap: 8px;
+  }
+  .search-bar { max-width: 100%; }
+}
